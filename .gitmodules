@@ -1,6 +1,6 @@
 [submodule "frontend"]
 	path = frontend
-	url = https://github.com/istrejo/frontend.git
+	url = https://github.com/istrejo/albus-frontend.git
 [submodule "backend"]
 	path = backend
-	url = https://github.com/istrejo/backend.git
+	url = https://github.com/istrejo/albus-backend.git
